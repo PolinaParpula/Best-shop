@@ -1,0 +1,120 @@
+@charset "UTF-8";
+.account-icon {
+  font-size: 32px;
+  padding: 15px;
+  cursor: pointer;
+}
+
+/* Модалка */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+.modal.show {
+  display: flex;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 300px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+.input-group label {
+  margin-bottom: 5px;
+  display: block;
+}
+.input-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+.input-group input:focus {
+  border-color: #333;
+}
+.input-group .error {
+  display: block;
+  color: red;
+  font-size: 12px;
+  min-height: 14px;
+}
+
+.password-wrapper {
+  position: relative;
+}
+.password-wrapper .eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #0059c9;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+.header .container {
+  display: flex;
+  align-items: center;
+}
+.header .container .logo {
+  margin-right: auto;
+}
+.header .container .nav {
+  margin-bottom: 100 auto;
+  display: flex;
+  gap: 20px;
+}
+.header .container .user {
+  margin-left: auto;
+}
+.header .container .user img {
+  width: 32px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/*# sourceMappingURL=dist.map */
